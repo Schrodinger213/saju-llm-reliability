@@ -1,0 +1,39 @@
+{
+  "run": "main",
+  "models": {
+    "gemini": "gemini-4-argon",
+    "openai": "gpt-6.1-sol",
+    "anthropic": "claude-sonnet-5-5"
+  },
+  "n_charts": 60,
+  "reps": 10,
+  "workers_per_provider": 4,
+  "anthropic_max_tokens": 16000,
+  "request_timeout_sec": 900,
+  "content_retries": 3,
+  "content_wait_sec": 5,
+  "transient_tries": 12,
+  "transient_wait_sec": [
+    15,
+    600
+  ],
+  "order_seed": 20261124,
+  "chart_seed": 20261123,
+  "bfi_file": "../../BFI2_Korean_60.xlsx",
+  "bfi_sha256": "094fbc0eda840587f27c288134306d7b2183629fd780edc50a9ca220decfa1c4",
+  "env_files": [
+    "../05_API_키/.env"
+  ],
+  "min_valid_reps": 5,
+  "bfi_min_items_domain": 9,
+  "alpha": 0.05,
+  "normality_alpha": 0.05,
+  "permutation_n": 10000,
+  "bootstrap_n": 2000,
+  "permutation_seed": 20261125,
+  "paths": {
+    "raw": "../04_스크랩_raw",
+    "parsed": "../07_분석/중간자료",
+    "results": "../08_분석결과"
+  }
+}
